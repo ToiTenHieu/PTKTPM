@@ -1,2 +1,0 @@
-# PTKTPM
-Phải chịu
